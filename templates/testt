@@ -1,0 +1,20 @@
+<!-- Register Form -->
+  <div class="min-h-screen flex items-center justify-center">
+    <div class="bg-blue-300 p-8 rounded-lg shadow-xl w-7/12 sm:w-96">
+      <h2 class="text-2xl font-bold mb-6 text-center">Register</h2>
+      <form method="POST">
+        <div class="mb-4">
+          <label class="block text-gray-700">Username</label>
+          <input name="username" class="w-full bg-slate-200 px-3 py-2 border rounded-lg" placeholder="Create a username" type="text" required />
+        </div>
+        <div class="mb-4">
+          <label class="block text-gray-700">Password</label>
+          <input name="password" class="w-full bg-slate-200 px-3 py-2 border rounded-lg" placeholder="Create a password" type="password" required />
+        </div>
+        <button class="w-full bg-blue-500 text-white py-2 rounded-lg hover:bg-blue-600 hover:shadow-lg" type="submit">Register</button>
+      </form>
+      <p class="mt-4 text-center text-sm text-gray-800">
+        Already have an account? <a href="{{ url_for('login') }}" class="text-blue-800 hover:underline">Login here</a>
+      </p>
+    </div>
+  </div>
