@@ -229,28 +229,6 @@ def income():
     date_clause = "AND date BETWEEN ? AND ?"
     params = [user_id, start_date + " 00:00:00", end_date + " 23:59:59"]
 
-                                        # date_range = request.args.get('date_range', '')
-
-                                        # # Step 1: If no range is selected, use current month
-                                        # if not date_range:
-                                        #     today = datetime.today()
-                                        #     start = today.replace(day=1).strftime("%Y-%m-%d")
-                                        #     end = today.strftime("%Y-%m-%d")
-                                        #     date_range = f"{start} to {end}"
-
-                                        # # Step 2: Use your existing clause-building logic
-                                        # clause = ""
-                                        # date_params = []
-                                        # if "to" in date_range:
-                                        #     start, end = [d.strip() for d in date_range.split("to")]
-                                        #     clause = "AND date BETWEEN ? AND ?"
-                                        #     date_params = [start + " 00:00:00", end + " 23:59:59"]
-                                        # elif date_range:
-                                        #     clause = "AND date(date) = date(?)"
-                                        #     date_params = [date_range.strip()]
-
-
-
     if request.method == 'POST':
         source = request.form['source']
         amount = request.form['amount']
