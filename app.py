@@ -563,6 +563,7 @@ def expense_category_data():
 
     labels = [row[0] or "Other" for row in results]
     data = [row[1] for row in results]
+    
     return jsonify({'labels': labels, 'data': data})
 
 
